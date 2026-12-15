@@ -1,18 +1,28 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "10.5281/zenodo.6387085",
+  "description": "This dataset is an EEG recording organized in the Brain Imaging Data Structure (BIDS) format using MNE-BIDS. It is derived from a Zenodo deposit and is shared under a CC-BY-4.0 license. The README gives only references to the BIDS conversion tooling and the EEG-BIDS specification, so little is documented about the recordings themselves.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "[Unspecified1]": {},
     "[Unspecified2]": {}
   },
-  "title": "10.5281/zenodo.6387085",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "BIDS"
+    },
+    {
+      "term": "MNE-BIDS"
+    },
+    {
+      "term": "electrophysiology"
+    }
   ],
-  "resource_type_specific": "EEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm001593",
@@ -35,6 +45,11 @@
       "relation_type": "References"
     }
   ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
   "sizes": [
     "49.73 GB (221 files)"
   ],
@@ -43,23 +58,5 @@
     ".json",
     ".tsv"
   ],
-  "description": "A BIDS-formatted electroencephalography (EEG) dataset of BioSemi BDF recordings (about 49.7 GB in 221 files), organized with MNE-BIDS (version 0.21.0) and associated with the Zenodo deposit 10.5281/zenodo.6387085. The available README only cites the MNE-BIDS and EEG-BIDS references used to structure the data, so the experimental paradigm, participants and task are not documented in the available metadata.",
-  "keywords": [
-    {
-      "term": "electroencephalography"
-    },
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "BIDS"
-    },
-    {
-      "term": "BioSemi"
-    },
-    {
-      "term": "MNE-BIDS"
-    }
-  ],
-  "source_hash": "fdfcd4dc6229141439c88637ae43642c1aff564b1db1e767a0afbe838f085ba7"
+  "source_hash": "e7cfdef87be79a420bcd1f4bb3469aee9066cd2b8f77854ab49d6da9c9fcdc25"
 }
