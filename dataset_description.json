@@ -1,10 +1,15 @@
 {
-  "Name": "10.5281/zenodo.6387085",
+  "Name": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "[Unspecified1]",
-    "[Unspecified2]"
+    "Mugihiko Kato",
+    "Toshiki Okumura",
+    "Yasuhiro Tsubo",
+    "Junya Honda",
+    "Masashi Sugiyama",
+    "Kazushige Touhara",
+    "Masako Okamoto"
   ],
   "GeneratedBy": [
     {
@@ -16,8 +21,17 @@
   "License": "CC-BY-4.0",
   "SourceDatasets": [
     {
-      "URL": "10.5281/zenodo.6387085"
+      "DOI": "10.5281/zenodo.6387085",
+      "URL": "https://doi.org/10.5281/zenodo.6387085",
+      "Version": "1"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1073/pnas.2114966119",
+    "https://doi.org/10.5281/zenodo.6387085"
+  ],
+  "EthicsApprovals": [
+    "Written informed consent was obtained from the subjects before conducting the experiments. The study was approved by the ethics committee of the University of Tokyo and in accordance with the Declaration of Helsinki."
+  ]
 }

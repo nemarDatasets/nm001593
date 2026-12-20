@@ -1,13 +1,18 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "10.5281/zenodo.6387085",
-  "description": "This dataset is an EEG recording organized in the Brain Imaging Data Structure (BIDS) format using MNE-BIDS. It is derived from a Zenodo deposit and is shared under a CC-BY-4.0 license. The README gives only references to the BIDS conversion tooling and the EEG-BIDS specification, so little is documented about the recordings themselves.",
+  "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
+  "description": "This dataset is an EEG recording organized in the Brain Imaging Data Structure (BIDS) format. It is derived from Zenodo deposit 10.5281/zenodo.6387085 (version 1, CC-BY-4.0), which reproduces Kato et al. (2022, PNAS, 10.1073/pnas.2114966119). The EEG was recorded with a BioSemi system at 2048 Hz; event triggers are in the Status (TRIG) channel of each .bdf file.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "[Unspecified1]": {},
-    "[Unspecified2]": {}
+    "Mugihiko Kato": {},
+    "Toshiki Okumura": {},
+    "Yasuhiro Tsubo": {},
+    "Junya Honda": {},
+    "Masashi Sugiyama": {},
+    "Kazushige Touhara": {},
+    "Masako Okamoto": {}
   },
   "keywords": [
     {
@@ -43,6 +48,16 @@
       "identifier": "10.1038/s41597-019-0104-8",
       "identifier_type": "DOI",
       "relation_type": "References"
+    },
+    {
+      "identifier": "10.1073/pnas.2114966119",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.5281/zenodo.6387085",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",

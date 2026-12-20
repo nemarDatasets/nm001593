@@ -1,0 +1,51 @@
+# Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding
+
+This BIDS dataset converts the Zenodo deposit `10.5281/zenodo.6387085` (version 1, CC-BY-4.0), which reproduces the results of Kato et al. (2022), *PNAS*, `10.1073/pnas.2114966119`.
+
+## Contents
+
+- **220** BIDS subject folders (`sub-001` to `sub-220`), each with **one** BioSemi `.bdf` EEG recording (`task-rest`).
+- Per-recording channel counts: **73** channels (72 EEG + 1 trigger channel) in 170 recordings, and **81** channels (80 EEG + 1 trigger channel) in 50 recordings. All recordings are sampled at **2048 Hz**.
+- The paper reports 22 subjects retained for analysis, from 26 enrolled. The Zenodo record description used for this conversion does not document how the 220 folders map to those participants, so this README does not state a folder-to-participant mapping.
+- The paper's experiment has five sessions over four days; the EEG session is the one converted here.
+
+## Events
+
+There are no `*_events.tsv` files. Event triggers are stored in the BioSemi `Status` (`TRIG`) channel inside each `.bdf` recording. `*_channels.tsv` lists this channel with type `TRIG` in all 220 recordings.
+
+## Directory layout
+
+```
+dataset_description.json
+participants.tsv
+participants.json
+README.md
+CHANGES
+LICENSE
+.bidsignore
+.gitignore
+sub-001/ ... sub-220/
+    sub-XXX_scans.tsv
+    eeg/
+        sub-XXX_task-rest_eeg.bdf
+        sub-XXX_task-rest_eeg.json
+        sub-XXX_task-rest_channels.tsv
+```
+
+`acq_time` in every `*_scans.tsv` is `n/a`.
+
+## Source & License
+
+- Source: Zenodo `10.5281/zenodo.6387085`, `https://doi.org/10.5281/zenodo.6387085` (version 1, `CC-BY-4.0`).
+- Publication: Kato et al. (2022), *PNAS*, `10.1073/pnas.2114966119`.
+- License: `CC-BY-4.0` (see `LICENSE`).
+
+## Ethics
+
+The study was approved by the ethics committee of the University of Tokyo and in accordance with the Declaration of Helsinki. Written informed consent was obtained from the subjects before conducting the experiments (Kato et al., 2022, PNAS, doi:10.1073/pnas.2114966119).
+
+## References
+
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896). https://doi.org/10.21105/joss.01896
+
+Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld, R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. Scientific Data, 6, 103. https://doi.org/10.1038/s41597-019-0104-8
