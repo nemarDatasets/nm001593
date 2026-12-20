@@ -2,15 +2,46 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset is an EEG recording organized in the Brain Imaging Data Structure (BIDS) format. It is derived from Zenodo deposit 10.5281/zenodo.6387085 (version 1, CC-BY-4.0), which reproduces Kato et al. (2022, PNAS, 10.1073/pnas.2114966119). The EEG was recorded with a BioSemi system at 2048 Hz; event triggers are in the Status (TRIG) channel of each .bdf file.",
+  "description": "This dataset contains BioSemi EEG recordings (2048 Hz, 72 or 80 EEG channels plus a trigger channel) collected to study how odor representations evolve over time in the human brain. It is a BIDS conversion of a Zenodo deposit that reproduces the results of Kato et al. (2022), who applied EEG decoding to characterize the spatiotemporal dynamics of odor processing. The dataset comprises 220 recordings, and event triggers are stored in the BDF status channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Mugihiko Kato": {},
-    "Toshiki Okumura": {},
-    "Yasuhiro Tsubo": {},
+    "Mugihiko Kato": {
+      "orcid": "0000-0003-3239-0878",
+      "affiliations": [
+        {
+          "name": "Graduate School of Agricultural and Life Sciences, the University of Tokyo, Bunkyo-ku, Tokyo, 113-8657, Japan"
+        }
+      ]
+    },
+    "Toshiki Okumura": {
+      "orcid": "0000-0003-2059-5323",
+      "affiliations": [
+        {
+          "name": "Graduate School of Agricultural and Life Sciences, the University of Tokyo, Bunkyo-ku, Tokyo, 113-8657, Japan"
+        }
+      ]
+    },
+    "Yasuhiro Tsubo": {
+      "orcid": "0000-0002-7013-9409",
+      "affiliations": [
+        {
+          "name": "College of Information Science and Engineering, Ritsumeikan University, Kusatsu, 525-8577, Japan"
+        }
+      ]
+    },
     "Junya Honda": {},
-    "Masashi Sugiyama": {},
+    "Masashi Sugiyama": {
+      "orcid": "0000-0001-6658-6743",
+      "affiliations": [
+        {
+          "name": "Graduate School of Frontier Sciences, the University of Tokyo, Kashiwa-shi, Chiba, 277-8561, Japan"
+        },
+        {
+          "name": "International Research Center for Neurointelligence (WPI-IRCN), Institutes for Advanced Study, the University of Tokyo, Tokyo, 113-0033, Japan"
+        }
+      ]
+    },
     "Kazushige Touhara": {},
     "Masako Okamoto": {}
   },
@@ -19,13 +50,23 @@
       "term": "EEG"
     },
     {
-      "term": "BIDS"
+      "term": "olfaction"
     },
     {
-      "term": "MNE-BIDS"
+      "term": "odor representation"
     },
     {
-      "term": "electrophysiology"
+      "term": "decoding"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Smell",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
     }
   ],
   "related_identifiers": [
@@ -52,7 +93,7 @@
     {
       "identifier": "10.1073/pnas.2114966119",
       "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "10.5281/zenodo.6387085",
@@ -71,7 +112,9 @@
   "formats": [
     ".bdf",
     ".json",
+    ".md",
     ".tsv"
   ],
-  "source_hash": "e7cfdef87be79a420bcd1f4bb3469aee9066cd2b8f77854ab49d6da9c9fcdc25"
+  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz using 72 or 80 EEG channels plus one trigger channel. Event triggers are embedded in the BDF Status (TRIG) channel. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
+  "source_hash": "2eb7ad4283cdd6c9d0a92e06c7dd9a81e1070eaf412fd2987b7310c152dfafaf"
 }
