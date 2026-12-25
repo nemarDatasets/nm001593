@@ -1,1 +1,5 @@
+1.0.2	2026-12-25
+	- Scrubbed all 220 BDF 256-byte headers to anonymized BIDS sentinels (X X X X, Startdate X X X X, 01.01.85, 00.00.00) with zero signal changes.
+	- Added Privacy disclosure in README.md.
+
 1.0.1	2026-12-20
