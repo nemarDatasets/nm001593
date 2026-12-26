@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset contains BioSemi EEG recordings (2048 Hz, 72 EEG channels) acquired during odor presentation, used to decode the spatiotemporal dynamics of odor representations in the human brain. It is a BIDS conversion of a Zenodo deposit that reproduces the results of Kato et al. (2022). The recordings are organized into 220 sequentially numbered subject folders, each with a single BDF recording, and trigger events are stored in the Status channel.",
-  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz using 72 EEG channels. Some recordings also include 8 analog auxiliary channels, and event triggers are stored in the Status channel. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
+  "description": "This dataset provides BIDS-formatted EEG recordings of human responses to odor presentation, converted from a Zenodo deposit that reproduces the results of Kato et al. (2022). Data were recorded with a 72-channel BioSemi system at 2048 Hz and comprise 220 recording files, with event triggers stored in the Status channel. The original study used EEG decoding to examine the spatiotemporal dynamics of odor representations in the human brain.",
+  "methods_description": "EEG was recorded with a BioSemi system (72 EEG channels plus a Status trigger channel; some recordings also include 8 analog auxiliary channels) at a 2048 Hz sampling rate. Odor presentation event triggers are stored in the Status channel of each BDF file. Written informed consent was obtained and the study was approved by the ethics committee of the University of Tokyo.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,16 +51,13 @@
       "term": "EEG"
     },
     {
-      "term": "Smell",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
+      "term": "olfaction"
     },
     {
       "term": "odor representation"
     },
     {
-      "term": "decoding"
+      "term": "EEG decoding"
     },
     {
       "term": "BioSemi"
@@ -112,5 +109,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "0aaf24925b2834b2735f35260f75aacf9a0d4dade4adb51126895af430ab38d8"
+  "source_hash": "404c954e524f8c4a14f3f37e8f97730a76d358e45f6bbe59aa68195c640ee103"
 }
