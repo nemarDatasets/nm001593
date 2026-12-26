@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+	- Updated participant_id.Description in participants.json to state that sub-001 through sub-220 index individual upstream BDF files rather than confirmed unique human participants.
+
 1.0.7	2026-12-26
 	- Reconciled the session-count wording in README.md so it consistently states that upstream provides 220 BDF files without a session/participant mapping table.
 

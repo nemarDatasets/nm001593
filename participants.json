@@ -1,6 +1,6 @@
 {
     "participant_id": {
-        "Description": "Unique participant identifier"
+        "Description": "Sequential BIDS folder identifier (sub-001 through sub-220) indexing the 220 individual upstream BDF recording files; the upstream Zenodo deposit does not provide a mapping to the 26 enrolled / 22 analyzed human participants reported in Kato et al. (2022)."
     },
     "age": {
         "Description": "Age of the participant at time of testing (all values are n/a; not provided in the upstream Zenodo deposit).",
