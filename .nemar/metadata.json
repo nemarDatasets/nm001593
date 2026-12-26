@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset contains EEG recordings of the human brain's responses to odors, collected to study the spatiotemporal dynamics of odor representations through multivariate decoding. It comprises 220 BioSemi BDF recordings sampled at 2048 Hz, with 72 or 80 EEG channels plus a trigger channel. It is a BIDS conversion of the Zenodo deposit that reproduces the results of Kato et al. (2022).",
-  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz using 72 or 80 EEG channels plus one trigger channel. Event triggers are stored in the BioSemi Status channel. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
+  "description": "This dataset contains BioSemi EEG recordings (72 EEG channels, 2048 Hz) collected to study how odor representations unfold over time in the human brain. It is a BIDS conversion of a Zenodo deposit that reproduces the EEG decoding analyses of Kato et al. (2022). Event triggers are stored in the Status channel of each BDF recording.",
+  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz using 72 EEG channels, with some recordings also including 8 analog auxiliary channels. Event triggers were stored in the Status channel. Participants gave written informed consent, and the study was approved by the ethics committee of the University of Tokyo.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,14 +60,14 @@
       "term": "decoding"
     },
     {
-      "term": "Smell",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
-    },
-    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Smell",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
     }
   ],
   "related_identifiers": [
@@ -116,5 +116,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "158d4a7f898639966af7dd54b867f39d5fa4d47811b18a6987c75debd027ba3e"
+  "source_hash": "d9a0432cb72d5e98fcc3d6212457bf847fb17e2dc1a84aad503201be16767bbc"
 }
