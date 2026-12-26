@@ -7,12 +7,12 @@ This BIDS dataset converts the Zenodo deposit `10.5281/zenodo.6387085` (version 
 - **220** BIDS subject folders (`sub-001` to `sub-220`), each with **one** BioSemi `.bdf` EEG recording (`task-rest`).
 - Per-recording channel counts: **73** channels (72 EEG + 1 `Status` trigger channel) in 170 recordings (e.g., `sub-051`), and **81** channels (72 EEG + 8 BioSemi analog auxiliary channels `Ana1`-`Ana8` + 1 `Status` trigger channel) in 50 recordings (e.g., `sub-001`). All recordings are sampled at **2048 Hz**.
 - Task label note: filenames retain the `task-rest` label from the initial conversion; the underlying experiment is the odor presentation and EEG decoding paradigm reported in Kato et al. (2022), *PNAS* (`10.1073/pnas.2114966119`).
-- The paper reports 22 subjects retained for analysis, from 26 enrolled. The Zenodo record description used for this conversion does not document how the 220 folders map to those participants, so this README does not state a folder-to-participant mapping.
+- The paper reports 22 subjects retained for analysis, from 26 enrolled. The 220 `sub-*` folders correspond to individual BDF recording files flattened to sequential subject IDs (`sub-001`–`sub-220`) during initial BIDS conversion; the upstream Zenodo deposit does not include a folder-to-participant mapping table, so this README does not assert one.
 - The paper's experiment has five sessions over four days; the EEG session is the one converted here.
 
 ## Events
 
-There are no `*_events.tsv` files. Event triggers are stored in the BioSemi `Status` (`TRIG`) channel inside each `.bdf` recording. `*_channels.tsv` lists this channel with type `TRIG` in all 220 recordings.
+There are no `*_events.tsv` files. Event triggers are stored in the BioSemi `Status` (`TRIG`) channel inside each `.bdf` recording (`*_channels.tsv` lists this channel with type `TRIG` in all 220 recordings). Inspection of `sub-001/eeg/sub-001_task-rest_eeg.bdf` (first 200 s) shows a baseline of `65280` (`0xFF00`) with low-byte trigger pulses (`code & 0xFF`) `2, 3, 6, 7, 9, 10, 16, 17, 21, 22` (2–4 samples wide). The upstream Zenodo record (`10.5281/zenodo.6387085`, v1) does not provide an odor-to-trigger-code lookup table.
 
 ## Directory layout
 

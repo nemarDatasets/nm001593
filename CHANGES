@@ -1,3 +1,7 @@
+1.0.4	2026-12-26
+	- Documented the observed BioSemi Status channel trigger codes in sub-001 and noted that upstream does not provide an odor-to-code lookup table.
+	- Clarified why the BIDS tree contains 220 flattened sub-* folders versus 26 enrolled / 22 analyzed participants in Kato et al. (2022).
+
 1.0.3	2026-12-25
 	- Documented the 8 additional BioSemi analog auxiliary channels (Ana1-Ana8) present in the 50 81-channel recordings versus the 170 73-channel recordings, and clarified the task-rest filename label in README.md.
 	- Added the missing release description for version 1.0.1.
