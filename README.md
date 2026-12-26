@@ -12,8 +12,8 @@ This BIDS dataset converts the Zenodo deposit `10.5281/zenodo.6387085` (version 
 
 ## Paradigm and Electrode Layout
 
-- **Paradigm (Kato et al., 2022, *PNAS*, )**: Participants underwent an olfactory presentation and EEG decoding experiment across five sessions over four days (odor stimuli, trial structure/timing, and task instructions are described in the published article; the upstream Zenodo deposit  v1 does not include a separate stimulus-list or trial-timing table).
-- **Electrode layout (from )**: BioSemi ActiveTwo 64-channel 10–20 scalp EEG montage (, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ), plus 8 external channels (–), 1  () channel, and—in the 50 81-channel recordings—8 BioSemi analog auxiliary channels (–).
+- **Paradigm (Kato et al., 2022, *PNAS*, `10.1073/pnas.2114966119`)**: Participants underwent an olfactory presentation and EEG decoding experiment across five sessions over four days (odor stimuli, trial structure/timing, and task instructions are described in the published article; the upstream Zenodo deposit `10.5281/zenodo.6387085` v1 does not include a separate stimulus-list or trial-timing table).
+- **Electrode layout (from `*_channels.tsv`)**: BioSemi ActiveTwo 64-channel 10-20 scalp EEG montage (`Fp1`, `AF7`, `AF3`, `F1`, `F3`, `F5`, `F7`, `FT7`, `FC5`, `FC3`, `FC1`, `C1`, `C3`, `C5`, `T7`, `TP7`, `CP5`, `CP3`, `CP1`, `P1`, `P3`, `P5`, `P7`, `P9`, `PO7`, `PO3`, `O1`, `Iz`, `Oz`, `POz`, `Pz`, `CPz`, `Fpz`, `Fp2`, `AF8`, `AF4`, `AFz`, `Fz`, `F2`, `F4`, `F6`, `F8`, `FT8`, `FC6`, `FC4`, `FC2`, `FCz`, `Cz`, `C2`, `C4`, `C6`, `T8`, `TP8`, `CP6`, `CP4`, `CP2`, `P2`, `P4`, `P6`, `P8`, `P10`, `PO8`, `PO4`, `O2`), plus 8 external channels (`EXG1`-`EXG8`), 1 `Status` (`TRIG`) channel, and—in the 50 81-channel recordings—8 BioSemi analog auxiliary channels (`Ana1`-`Ana8`).
 
 ## Events
 
