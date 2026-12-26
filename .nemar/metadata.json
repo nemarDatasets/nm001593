@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset contains BioSemi EEG recordings (2048 Hz, 72 or 80 EEG channels plus a trigger channel) collected to study how odor representations evolve over time in the human brain. It is a BIDS conversion of a Zenodo deposit that reproduces the results of Kato et al. (2022), who applied EEG decoding to characterize the spatiotemporal dynamics of odor processing. The dataset comprises 220 recordings, and event triggers are stored in the BDF status channel.",
+  "description": "This dataset contains EEG recordings of the human brain's responses to odors, collected to study the spatiotemporal dynamics of odor representations through multivariate decoding. It comprises 220 BioSemi BDF recordings sampled at 2048 Hz, with 72 or 80 EEG channels plus a trigger channel. It is a BIDS conversion of the Zenodo deposit that reproduces the results of Kato et al. (2022).",
+  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz using 72 or 80 EEG channels plus one trigger channel. Event triggers are stored in the BioSemi Status channel. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -59,14 +60,14 @@
       "term": "decoding"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "Smell",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -107,7 +108,7 @@
     "eeg"
   ],
   "sizes": [
-    "49.73 GB (221 files)"
+    "99.46 GB (441 files)"
   ],
   "formats": [
     ".bdf",
@@ -115,6 +116,5 @@
     ".md",
     ".tsv"
   ],
-  "methods_description": "EEG was recorded with a BioSemi system at 2048 Hz using 72 or 80 EEG channels plus one trigger channel. Event triggers are embedded in the BDF Status (TRIG) channel. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
-  "source_hash": "2eb7ad4283cdd6c9d0a92e06c7dd9a81e1070eaf412fd2987b7310c152dfafaf"
+  "source_hash": "158d4a7f898639966af7dd54b867f39d5fa4d47811b18a6987c75debd027ba3e"
 }
