@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset provides BIDS-formatted EEG recordings of human responses to odor presentation, converted from a Zenodo deposit that reproduces the results of Kato et al. (2022). Data were recorded with a 72-channel BioSemi system at 2048 Hz and comprise 220 recording files, with event triggers stored in the Status channel. The original study used EEG decoding to examine the spatiotemporal dynamics of odor representations in the human brain.",
-  "methods_description": "EEG was recorded with a BioSemi system (72 EEG channels plus a Status trigger channel; some recordings also include 8 analog auxiliary channels) at a 2048 Hz sampling rate. Odor presentation event triggers are stored in the Status channel of each BDF file. Written informed consent was obtained and the study was approved by the ethics committee of the University of Tokyo.",
+  "description": "This dataset provides BioSemi 72-channel EEG recordings (2048 Hz) from an olfactory experiment investigating the spatiotemporal dynamics of odor representations in the human brain using EEG decoding. It is a BIDS conversion of a Zenodo deposit that reproduces the results of Kato et al. (2022). The experiment comprised multiple sessions over four days, and the converted data include 220 recording files with triggers stored in the Status channel.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64-channel 10-20 scalp montage plus external channels, with some recordings including 8 analog auxiliary channels) at a 2048 Hz sampling rate. Event triggers are stored in the BioSemi Status channel. Written informed consent was obtained and the study was approved by the University of Tokyo ethics committee.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -57,10 +57,15 @@
       "term": "odor representation"
     },
     {
-      "term": "EEG decoding"
+      "term": "decoding"
     },
     {
       "term": "BioSemi"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -109,5 +114,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "404c954e524f8c4a14f3f37e8f97730a76d358e45f6bbe59aa68195c640ee103"
+  "source_hash": "bdaca80a73e67f236c1c0a816641d5eb1514186d4015169511e785c7a3b22710"
 }
