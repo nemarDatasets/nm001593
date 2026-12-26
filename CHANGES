@@ -1,5 +1,10 @@
+1.0.3	2026-12-25
+	- Documented the 8 additional BioSemi analog auxiliary channels (Ana1-Ana8) present in the 50 81-channel recordings versus the 170 73-channel recordings, and clarified the task-rest filename label in README.md.
+	- Added the missing release description for version 1.0.1.
+
 1.0.2	2026-12-25
 	- Scrubbed all 220 BDF 256-byte headers to anonymized BIDS sentinels (X X X X, Startdate X X X X, 01.01.85, 00.00.00) with zero signal changes.
 	- Added Privacy disclosure in README.md.
 
 1.0.1	2026-12-20
+	- Initial BIDS metadata curation: set Kato et al. (2022) PNAS title, authors, and University of Tokyo ethics approval, added README.md overview and directory layout, scrubbed acq_time in scans.tsv, and added CC-BY-4.0 LICENSE.
