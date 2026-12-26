@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset contains 220 BioSemi BDF EEG recordings (2048 Hz, 72 EEG channels plus a trigger channel, with auxiliary channels in some recordings) from an olfactory experiment on the spatiotemporal dynamics of odor representations in the human brain. It is a BIDS conversion of the Zenodo deposit that reproduces the EEG decoding analyses of Kato et al. (2022). Triggers are stored in the BioSemi Status channel.",
-  "methods_description": "Scalp EEG was recorded with a BioSemi ActiveTwo 64-channel 10-20 montage plus 8 external channels at 2048 Hz during odor presentation, across five sessions over four days according to the original paper. Event triggers are stored in the Status channel. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
+  "description": "This dataset contains BioSemi 64-channel EEG recordings (2048 Hz) from an olfactory study investigating the spatiotemporal dynamics of odor representations in the human brain using EEG decoding. It is a BIDS conversion of the Zenodo deposit accompanying Kato et al. (2022), comprising 220 recording files collected across multiple sessions. Event triggers are stored in the BioSemi Status channel.",
+  "methods_description": "Participants underwent an odor presentation experiment across five sessions over four days while EEG was recorded with a BioSemi ActiveTwo system (64 scalp channels in the 10-20 layout, 8 external channels, a Status trigger channel, and optionally 8 analog auxiliary channels) at 2048 Hz. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,7 +60,14 @@
       "term": "decoding"
     },
     {
-      "term": "BioSemi"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Smell",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
     }
   ],
   "related_identifiers": [
@@ -109,5 +116,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "b3405bb81e73b8a6f5444e4a3edf8a8542adf0855238344747b1bd3f22125faf"
+  "source_hash": "d6a7d14d953c0e4f3f9b0d3446ecee66ad2fd29522ec501af8b42cc796e27708"
 }
