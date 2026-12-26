@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "Raw EEG from 22 participants in the odor presentation experiment of Kato et al. (2022). Each participant contributed 10 runs, for a total of 220 BioSemi BDF recordings sampled at 2048 Hz. The Status channel carries the event triggers.",
-  "methods_description": "Participants rated odor pleasantness during the EEG session. The other four sessions involved sensory testing. The BioSemi ActiveTwo recordings contain 64 scalp channels, eight external inputs, a Status channel and, in 50 files, eight additional analog inputs. Participants provided written informed consent and the ethics committee of the University of Tokyo approved the study.",
+  "description": "Raw BioSemi EEG recordings from 22 participants who smelled ten odors and rated their pleasantness, drawn from the EEG session of Kato et al. (2022). The dataset comprises 220 runs (10 per participant), converted to BIDS with Status-channel triggers retained. It supports investigation of the spatiotemporal dynamics of odor representations in the human brain through EEG decoding.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (CMS/DRL) at 2048 Hz using 64 scalp electrodes in the 10-20 system plus eight external inputs (EXG1-EXG8) including mastoid and eye electrodes. Participants performed an odor presentation task in which they smelled ten odors and rated pleasantness. Triggers were recorded on the Status channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -54,20 +54,18 @@
       "term": "olfaction"
     },
     {
-      "term": "odor representation"
+      "term": "odor perception"
     },
     {
       "term": "decoding"
     },
     {
+      "term": "pleasantness rating"
+    },
+    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Smell",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
     }
   ],
   "related_identifiers": [
@@ -80,16 +78,6 @@
       "identifier": "https://nemar.org/dataset/nm001593",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.21105/joss.01896",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "10.1038/s41597-019-0104-8",
-      "identifier_type": "DOI",
-      "relation_type": "References"
     },
     {
       "identifier": "10.1073/pnas.2114966119",
@@ -112,9 +100,11 @@
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "d6a7d14d953c0e4f3f9b0d3446ecee66ad2fd29522ec501af8b42cc796e27708"
+  "source_hash": "c5d0c16d06d643ae0e3c3131d218fef70d75746025db4784b112224368f1c3a9"
 }
