@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset contains BioSemi 64-channel EEG recordings (2048 Hz) from an olfactory study investigating the spatiotemporal dynamics of odor representations in the human brain using EEG decoding. It is a BIDS conversion of the Zenodo deposit accompanying Kato et al. (2022), comprising 220 recording files collected across multiple sessions. Event triggers are stored in the BioSemi Status channel.",
-  "methods_description": "Participants underwent an odor presentation experiment across five sessions over four days while EEG was recorded with a BioSemi ActiveTwo system (64 scalp channels in the 10-20 layout, 8 external channels, a Status trigger channel, and optionally 8 analog auxiliary channels) at 2048 Hz. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
+  "description": "Raw EEG from 22 participants in the odor presentation experiment of Kato et al. (2022). Each participant contributed 10 runs, for a total of 220 BioSemi BDF recordings sampled at 2048 Hz. The Status channel carries the event triggers.",
+  "methods_description": "Participants rated odor pleasantness during the EEG session. The other four sessions involved sensory testing. The BioSemi ActiveTwo recordings contain 64 scalp channels, eight external inputs, a Status channel and, in 50 files, eight additional analog inputs. Participants provided written informed consent and the ethics committee of the University of Tokyo approved the study.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {

@@ -1,0 +1,28 @@
+{
+  "onset": {
+    "Description": "Time from recording start to the first sample of the trigger pulse.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the recorded trigger pulse.",
+    "Units": "s"
+  },
+  "sample": {
+    "Description": "Zero-based index of the first pulse sample at 2048 Hz."
+  },
+  "value": {
+    "Description": "Lower 16 bits of BioSemi Status. Subtract 65280 to recover the odor number used by the source analysis.",
+    "Levels": {
+      "65282": "Odor number 2",
+      "65283": "Odor number 3",
+      "65286": "Odor number 6",
+      "65287": "Odor number 7",
+      "65289": "Odor number 9",
+      "65290": "Odor number 10",
+      "65296": "Odor number 16",
+      "65297": "Odor number 17",
+      "65301": "Odor number 21",
+      "65302": "Odor number 22"
+    }
+  }
+}

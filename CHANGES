@@ -1,3 +1,9 @@
+1.0.9	2026-12-26
+	- Added odor trigger tables from the Status channel using the authors’ event codes.
+	- Corrected the earlier file-based grouping using the Zenodo 10.5281/zenodo.6387085 subject codes and run suffixes. The 220 BDFs represent 22 participants with 10 runs each.
+	- Renamed the task to odor, rebuilt participant and scan tables, and corrected the acquisition and auxiliary channel metadata.
+	- Corrected the README account of the source files and added a regenerated NeuralReport for the regrouped EEG recordings.
+
 1.0.8	2026-12-26
 	- Updated participant_id.Description in participants.json to state that sub-001 through sub-220 index individual upstream BDF files rather than confirmed unique human participants.
 

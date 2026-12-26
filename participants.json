@@ -1,33 +1,5 @@
 {
-    "participant_id": {
-        "Description": "Sequential BIDS folder identifier (sub-001 through sub-220) indexing the 220 individual upstream BDF recording files; the upstream Zenodo deposit does not provide a mapping to the 26 enrolled / 22 analyzed human participants reported in Kato et al. (2022)."
-    },
-    "age": {
-        "Description": "Age of the participant at time of testing (all values are n/a; not provided in the upstream Zenodo deposit).",
-        "Units": "years"
-    },
-    "sex": {
-        "Description": "Sex of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
-        "Levels": {
-            "F": "female",
-            "M": "male",
-            "O": "other"
-        }
-    },
-    "handedness": {
-        "Description": "Handedness of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
-        "Levels": {
-            "R": "right",
-            "L": "left",
-            "A": "ambidextrous"
-        }
-    },
-    "weight": {
-        "Description": "Body weight of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
-        "Units": "kg"
-    },
-    "height": {
-        "Description": "Body height of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
-        "Units": "m"
-    }
+  "participant_id": {
+    "Description": "Anonymous label for one participant in the analyzed EEG cohort. Each participant has ten odor runs."
+  }
 }
