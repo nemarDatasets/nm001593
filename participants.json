@@ -3,11 +3,11 @@
         "Description": "Unique participant identifier"
     },
     "age": {
-        "Description": "Age of the participant at time of testing",
+        "Description": "Age of the participant at time of testing (all values are n/a; not provided in the upstream Zenodo deposit).",
         "Units": "years"
     },
     "sex": {
-        "Description": "Sex of the participant",
+        "Description": "Sex of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
         "Levels": {
             "F": "female",
             "M": "male",
@@ -15,7 +15,7 @@
         }
     },
     "handedness": {
-        "Description": "Handedness of the participant",
+        "Description": "Handedness of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
         "Levels": {
             "R": "right",
             "L": "left",
@@ -23,11 +23,11 @@
         }
     },
     "weight": {
-        "Description": "Body weight of the participant",
+        "Description": "Body weight of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
         "Units": "kg"
     },
     "height": {
-        "Description": "Body height of the participant",
+        "Description": "Body height of the participant (all values are n/a; not provided in the upstream Zenodo deposit).",
         "Units": "m"
     }
 }

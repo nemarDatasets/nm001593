@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+	- Clarified in participants.json that age, sex, handedness, weight, and height are n/a for all 220 rows (not provided in the upstream Zenodo deposit).
+
 1.0.4	2026-12-26
 	- Documented the observed BioSemi Status channel trigger codes in sub-001 and noted that upstream does not provide an odor-to-code lookup table.
 	- Clarified why the BIDS tree contains 220 flattened sub-* folders versus 26 enrolled / 22 analyzed participants in Kato et al. (2022).
