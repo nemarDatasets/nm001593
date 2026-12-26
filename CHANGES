@@ -1,3 +1,6 @@
+1.0.7	2026-12-26
+	- Reconciled the session-count wording in README.md so it consistently states that upstream provides 220 BDF files without a session/participant mapping table.
+
 1.0.6	2026-12-26
 	- Added Paradigm and Electrode Layout section in README.md listing the 64-channel BioSemi 10-20 scalp montage, EXG1-EXG8, Ana1-Ana8 (81-ch recordings), and Status trigger channel, and pointing to Kato et al. (2022) for stimulus/trial details.
 

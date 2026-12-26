@@ -8,7 +8,7 @@ This BIDS dataset converts the Zenodo deposit `10.5281/zenodo.6387085` (version 
 - Per-recording channel counts: **73** channels (72 EEG + 1 `Status` trigger channel) in 170 recordings (e.g., `sub-051`), and **81** channels (72 EEG + 8 BioSemi analog auxiliary channels `Ana1`-`Ana8` + 1 `Status` trigger channel) in 50 recordings (e.g., `sub-001`). All recordings are sampled at **2048 Hz**.
 - Task label note: filenames retain the `task-rest` label from the initial conversion; the underlying experiment is the odor presentation and EEG decoding paradigm reported in Kato et al. (2022), *PNAS* (`10.1073/pnas.2114966119`).
 - The paper reports 22 subjects retained for analysis, from 26 enrolled. The 220 `sub-*` folders correspond to individual BDF recording files flattened to sequential subject IDs (`sub-001`–`sub-220`) during initial BIDS conversion; the upstream Zenodo deposit does not include a folder-to-participant mapping table, so this README does not assert one.
-- The paper's experiment has five sessions over four days; the EEG session is the one converted here.
+- The paper describes five sessions over four days; the upstream Zenodo deposit provides 220 individual BDF files without a folder-to-session/participant mapping table, so this README does not assert how many sessions are included in the 220 flattened `sub-001`–`sub-220` folders.
 
 ## Paradigm and Electrode Layout
 
