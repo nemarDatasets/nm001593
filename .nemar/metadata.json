@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "This dataset provides BioSemi 72-channel EEG recordings (2048 Hz) from an olfactory experiment investigating the spatiotemporal dynamics of odor representations in the human brain using EEG decoding. It is a BIDS conversion of a Zenodo deposit that reproduces the results of Kato et al. (2022). The experiment comprised multiple sessions over four days, and the converted data include 220 recording files with triggers stored in the Status channel.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (64-channel 10-20 scalp montage plus external channels, with some recordings including 8 analog auxiliary channels) at a 2048 Hz sampling rate. Event triggers are stored in the BioSemi Status channel. Written informed consent was obtained and the study was approved by the University of Tokyo ethics committee.",
+  "description": "This dataset contains 220 BioSemi BDF EEG recordings (2048 Hz, 72 EEG channels plus a trigger channel, with auxiliary channels in some recordings) from an olfactory experiment on the spatiotemporal dynamics of odor representations in the human brain. It is a BIDS conversion of the Zenodo deposit that reproduces the EEG decoding analyses of Kato et al. (2022). Triggers are stored in the BioSemi Status channel.",
+  "methods_description": "Scalp EEG was recorded with a BioSemi ActiveTwo 64-channel 10-20 montage plus 8 external channels at 2048 Hz during odor presentation, across five sessions over four days according to the original paper. Event triggers are stored in the Status channel. Written informed consent was obtained, and the study was approved by the ethics committee of the University of Tokyo.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,11 +61,6 @@
     },
     {
       "term": "BioSemi"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -114,5 +109,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "bdaca80a73e67f236c1c0a816641d5eb1514186d4015169511e785c7a3b22710"
+  "source_hash": "b3405bb81e73b8a6f5444e4a3edf8a8542adf0855238344747b1bd3f22125faf"
 }
