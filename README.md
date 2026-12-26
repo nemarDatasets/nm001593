@@ -10,6 +10,11 @@ This BIDS dataset converts the Zenodo deposit `10.5281/zenodo.6387085` (version 
 - The paper reports 22 subjects retained for analysis, from 26 enrolled. The 220 `sub-*` folders correspond to individual BDF recording files flattened to sequential subject IDs (`sub-001`–`sub-220`) during initial BIDS conversion; the upstream Zenodo deposit does not include a folder-to-participant mapping table, so this README does not assert one.
 - The paper's experiment has five sessions over four days; the EEG session is the one converted here.
 
+## Paradigm and Electrode Layout
+
+- **Paradigm (Kato et al., 2022, *PNAS*, )**: Participants underwent an olfactory presentation and EEG decoding experiment across five sessions over four days (odor stimuli, trial structure/timing, and task instructions are described in the published article; the upstream Zenodo deposit  v1 does not include a separate stimulus-list or trial-timing table).
+- **Electrode layout (from )**: BioSemi ActiveTwo 64-channel 10–20 scalp EEG montage (, , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , , ), plus 8 external channels (–), 1  () channel, and—in the 50 81-channel recordings—8 BioSemi analog auxiliary channels (–).
+
 ## Events
 
 There are no `*_events.tsv` files. Event triggers are stored in the BioSemi `Status` (`TRIG`) channel inside each `.bdf` recording (`*_channels.tsv` lists this channel with type `TRIG` in all 220 recordings). Inspection of `sub-001/eeg/sub-001_task-rest_eeg.bdf` (first 200 s) shows a baseline of `65280` (`0xFF00`) with low-byte trigger pulses (`code & 0xFF`) `2, 3, 6, 7, 9, 10, 16, 17, 21, 22` (2–4 samples wide). The upstream Zenodo record (`10.5281/zenodo.6387085`, v1) does not provide an odor-to-trigger-code lookup table.
