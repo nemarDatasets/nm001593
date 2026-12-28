@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding",
-  "description": "Raw BioSemi EEG recordings from 22 participants who smelled ten odors and rated their pleasantness, drawn from the EEG session of Kato et al. (2022). The dataset comprises 220 runs (10 per participant), converted to BIDS with Status-channel triggers retained. It supports investigation of the spatiotemporal dynamics of odor representations in the human brain through EEG decoding.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (CMS/DRL) at 2048 Hz using 64 scalp electrodes in the 10-20 system plus eight external inputs (EXG1-EXG8) including mastoid and eye electrodes. Participants performed an odor presentation task in which they smelled ten odors and rated pleasantness. Triggers were recorded on the Status channel.",
+  "description": "Raw EEG recordings from 22 participants who smelled ten odors and rated their pleasantness, collected to study the spatiotemporal dynamics of odor representations in the human brain through EEG decoding. The dataset contains 220 BioSemi BDF recordings (10 runs per participant) sampled at 2048 Hz with 64 scalp electrodes and external inputs. Trigger events are retained from the Status channel. It is a BIDS conversion of the EEG session from Kato et al. (2022).",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system (CMS/DRL) at 2048 Hz using 64 scalp electrodes in the 10-20 system plus eight external inputs (EXG1-EXG8). Some recordings include eight additional analog inputs. Participants smelled ten odors across 10 runs and rated pleasantness. Triggers are stored in the Status channel.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -51,21 +51,19 @@
       "term": "EEG"
     },
     {
-      "term": "olfaction"
+      "term": "Smell",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012903"
     },
     {
-      "term": "odor perception"
+      "term": "odor representation"
     },
     {
       "term": "decoding"
     },
     {
       "term": "pleasantness rating"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -96,7 +94,7 @@
     "eeg"
   ],
   "sizes": [
-    "99.46 GB (441 files)"
+    "49.73 GB (221 files)"
   ],
   "formats": [
     ".bdf",
@@ -106,5 +104,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "c5d0c16d06d643ae0e3c3131d218fef70d75746025db4784b112224368f1c3a9"
+  "source_hash": "8cb1e89b3d61098c589fcf9ce6ec46d16eaaa3083469e1fa380ddd6f2c066243"
 }
