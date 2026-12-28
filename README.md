@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001593-blue)](https://doi.org/10.82901/nemar.nm001593)
+
 # Spatiotemporal dynamics of odor representations in the human brain revealed by EEG decoding
 
 This raw EEG dataset contains all 220 BioSemi BDF recordings from the EEG session of Kato et al. (2022). Each of the 22 participants contributed 10 runs of an odor presentation task with pleasantness ratings.
